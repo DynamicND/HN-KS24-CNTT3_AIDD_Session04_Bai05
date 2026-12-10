@@ -33,3 +33,11 @@ Mỗi điều đáng chú ý một dòng. Cột "Quyết định" chỉ ghi mộ
 - Bộ kiểm tra sau lần triển khai đầu và sau khi duyệt đều đạt 9/9.
 - Agent chỉ sửa `todo.js` trong chặng triển khai.
 - Khung yêu cầu giữ nguyên sau commit `40031f5`.
+
+## 4. Kết quả `git log --oneline`
+
+```text
+ce151c2 Thêm lệnh rename
+40031f5 Yêu cầu: lệnh rename
+54817e6 Điểm xuất phát
+```
